@@ -1,0 +1,1 @@
+I used AI to help develop the Express API routes, configure the Vite proxy, connect Vue to the server, and troubleshoot the assignment. I entered the code into VS Code and tested the API routes, website, and error handling myself.
